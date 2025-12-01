@@ -1,0 +1,25 @@
+{
+  "title": "I’m Rohit, a Back-end Developer",
+  "subtitle": "Backend-focused developer skilled in building fast, secure, and scalable systems.",
+  "about": {
+    "heading": "About-me",
+    "text": "I am a backend developer specializing in Laravel and Spring Boot, with strong experience in building secure, scalable, high-performance applications."
+  },
+  "myWork": {
+    "heading": "My-Work",
+    "text": "I built a Library Management System using Laravel, a portfolio in Next.js, and a full e-commerce platform in WordPress. I designed all UIs in Figma."
+  },
+  "followMe": {
+    "heading": "Follow-Me",
+    "socialLinks": {
+      "instagram": "#",
+      "github": "#",
+      "linkedin": "#"
+    }
+  },
+  "images": {
+    "arrow": "/hero/down-arrow.png",
+    "heroImage": "/hero/hero-section-image.png",
+    "heroImag": "./app/assets/site-images/hero-section-image.png"
+  }
+}
